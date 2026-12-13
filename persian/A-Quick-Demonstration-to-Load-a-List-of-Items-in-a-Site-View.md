@@ -1,8 +1,11 @@
 # A Quick Demonstration to Load a List of Items in a Site View
+# نمایشی سریع برای بارگذاری فهرستی از آیتم‌ها در یک ویوی سایت
 
 This tutorial demonstrates how to build and configure a **List View** in Joomla Component Builder (JCB) using both **Dynamic GET** and **AJAX (FooTable)** methods. It also covers how to integrate the list into a Site View, adjust templates, and manage configuration fields - following the exact Joomla Component Builder workflow.
+این آموزش نشان می‌دهد چگونه با استفاده از هر دو روش **Dynamic GET** و **AJAX (FooTable)**، یک **ویوی لیست** در جوملا کامپوننت بیلدر (JCB) بسازید و پیکربندی کنید. همچنین نحوهٔ ادغام این فهرست در یک ویوی سایت، تنظیم قالب‌ها و مدیریت فیلدهای پیکربندی را پوشش می‌دهد - مطابق با گردش‌کار دقیق جوملا کامپوننت بیلدر.
 
 >  **Goal:** Load a list of items (sermons, in this case) in a Joomla Site View without filters, complete with pagination and layout control.
+>  **هدف:** بارگذاری فهرستی از آیتم‌ها (در این مورد، موعظه‌ها) در یک ویوی سایت جوملا، بدون فیلتر و همراه با صفحه‌بندی و کنترل لایه‌بندی.
 
 ---
 
