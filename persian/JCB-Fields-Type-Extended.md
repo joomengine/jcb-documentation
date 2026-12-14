@@ -1,10 +1,8 @@
 # JCB Fields Type Extended
-# نوع فیلدهای توسعه‌یافتهٔ JCB
-
-*(Based on the tutorial: "JCB Custom Fields Type Extended")*  
+# نوع فیلدهای توسعه‌یافته JCB
+  
 *(بر اساس آموزش: "نوع فیلد سفارشی توسعه‌یافتهٔ JCB")*  
 
-*(Click timestamp links to open the corresponding YouTube segments.)*  
 *(برای باز کردن بخش‌های متناظر در YouTube، روی پیوندهای زمان‌دار کلیک کنید.)*  
 
 ---
