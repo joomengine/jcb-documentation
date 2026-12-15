@@ -18,8 +18,6 @@
 ## ۱. مرور ویو‌سایت‌های موجود  
 [00:00:35](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h00m35s)
 
-Begin by examining your existing Site Views inside JCB.  
-In this example, the Sermon Distributor component already includes several views:
 با بررسی ویوسایت‌های موجود خود در JCB شروع کنید.  
 در این مثال، کامپوننت Sermon Distributor از قبل چندین ویو دارد:
 
