@@ -8,10 +8,9 @@
 
 ## Overview
 ## مرور
-In Joomla Component Builder, **Site Views** define what users see on the frontend. You can use **Dynamic GET queries** to pull data from your database tables and display it in lists, grids, or tables.  
-This tutorial extends the Sermon Distributor example component to demonstrate loading **all sermons** in a single site view, with flexible display options.
-در جوملا کامپوننت بیلدر، **ویوهای سایت** آنچه کاربران در فرانت‌اند می‌بینند را تعریف می‌کنند. می‌توانید از **کوئری‌های Dynamic GET** برای دریافت داده از جدول‌های دیتابیس و نمایش آن‌ها در فهرست‌ها، شبکه‌ها، یا جدول‌ها استفاده کنید.  
-این آموزش کامپوننت نمونه Sermon Distributor را گسترش می‌دهد تا بارگذاری **همه موعظه‌ها** را در یک ویوی سایت، با گزینه‌های نمایش انعطاف‌پذیر نشان دهد.
+ 
+در جوملا کامپوننت بیلدر، **ویوهای سایت** آنچه کاربران در فرانت‌اند می‌بینند را تعریف می‌کنند. می‌توانید از **کوئری‌های Dynamic GET** برای دریافت داده از جدول‌های دیتابیس و نمایش آن‌ها در فهرست‌ها list، گریدها grid ، یا جدول‌ها استفاده کنید.  
+این آموزش کامپوننت نمونه Sermon Distributor را بسط می‌دهد تا بارگذاری **کل Sermons** را در یک ویوی سایت، با گزینه‌های نمایش انعطاف‌پذیر نشان دهد.
 
 ---
 
