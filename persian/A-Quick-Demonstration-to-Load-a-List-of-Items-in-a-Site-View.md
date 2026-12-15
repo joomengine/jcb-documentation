@@ -15,7 +15,7 @@
 ---
 
 ## Step 1: Review Existing Site Views  
-## ۱. مرور سایت ویوهای موجود  
+## ۱. مرور سایت‌ویوهای موجود  
 [00:00:35](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h00m35s)
 
 Begin by examining your existing Site Views inside JCB.  
