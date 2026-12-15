@@ -34,6 +34,7 @@
 ---
 
 ## Step 2 – Prepare your toolchain
+
 ## قدم ۲ – آماده‌سازی ابزارهای خود
 
 ۱. **یک محیط جوملا محلی راه‌اندازی کنید** با استفاده از مجموعه ابزار OctoJoom، که کانتینرهای رسمی Docker جوملا و Traefik را برای شما فراهم می‌کند. برای راهنمای گام‌به‌گام، [راه‌اندازی محیط توسعه محلی با OctoJoom](./Setup-Local-Development-Environment-with-OctoJoom.md) را دنبال کنید یا همان نیازمندی‌های کانتینری را به‌صورت دستی بازسازی کنید.
@@ -49,6 +50,7 @@
 ---
 
 ## Step 3 – Build your first component
+
 ## قدم ۳ – ساخت نخستین کامپوننت
 
 ۱. **با یک مثال راهنما شروع کنید:** [هلو ورلد با جوملا کامپوننت بیلدر](./Hello-World-with-Joomla-Component-Builder.md) را دنبال کنید تا یک کامپوننت ساده از صفر بسازید، شامل ویوهای ادمین و سایت، لینک‌های منو و دسترسی‌ها. 
@@ -64,6 +66,7 @@
 ---
 
 ## Step 4 – Explore core building blocks
+
 ## قدم ۴ – کاوش بلوک‌های سازنده اصلی
 
 | مفهوم | چرا اهمیت دارد | منابع کلیدی |
@@ -83,9 +86,11 @@
 ---
 
 ## Step 5 – Choose your learning pathway
+
 ## قدم ۵ – مسیر یادگیری خود را انتخاب کنید
 
 ### 1. Project planning & collaboration
+
 ### ۱. برنامه‌ریزی پروژه و همکاری
 - [بررسی عمیق تنظیمات کامپوننت](./Component-Settings.md)
 - [تنظیمات کامپوننت](./Component-Settings-Overview.md)
@@ -94,6 +99,7 @@
 - [سیستم پشتیبان‌گیری خودکار](./Automated-backup-system-in-JCB.md)
 
 ### 2. Data management & automation
+
 ### ۲. مدیریت داده و خودکارسازی
 - [تنظیم داده‌های نمایشی MySQL](./Tweaking-MySQL-Demo-Data.md)
 - [ایجاد خودکار به‌روزرسانی‌های SQL](./Auto-create-SQL-updates-for-Componets-in-JCB.md)
@@ -102,6 +108,7 @@
 - [استفاده مجدد از کد سفارشی](./Reuse-Custom-Code.md)
 
 ### 3. User experience & site delivery
+
 ### ۳. تجربه کاربر و ارائه سایت
 لایه‌ها، Dynamic Get‌ها، کتابخانه‌های اختیاری JavaScript/CSS و پلیس هولدرهای کد سفارشی قابل‌استفاده مجدد را ترکیب کنید تا تجربه‌های جلا یافته ادمین و فرانت‌اند بسازید که مدل داده شما را آینه می‌کنند. وقتی نیاز به هم‌گام‌سازی با مخازن مشترک یا حفظ سفارشی‌سازی‌های بلندمدت دارید، ویوهای سایت را بازنشانی یا فورک کنید.
 - [ویوهای ادمین سفارشی](./Custom-Admin-Views.md)
@@ -110,6 +117,7 @@
 - [گزینه داشبورد سفارشی](./The-custom-dashboard-option-in-JCB.md)
 
 ### 4. Extensibility & ecosystem
+
 ### ۴. قابلیت توسعه و اکوسیستم
 - [مرور قطعه‌کدهای جامعه](./General-overview-of-how-community-snippets-work.md)
 - [بازنویسی کلاس مبتنی بر قدرت و تزریق منبع](./Power-Based-Class-Overriding-and-Source-Injection.md)
@@ -124,6 +132,7 @@
 ---
 
 ## Step 6 – Maintain and scale your builds
+
 ## قدم ۶ – نگهداری و مقیاس‌پذیری ساخت‌های خود
 
 ۱. **مدیریت پیکربندی سراسری:** تنظیمات سطح کامپوننت را از طریق [تنظیمات سراسری](./Global-Settings-of-Component-Builder.md) مسلط شوید و یاد بگیرید پارامترهای منو چگونه در [مدیریت گزینه‌های پیکربندی کامپوننت](./Manage-a-Components-Global-Config-Option-Field-in-Relation-With-Menu-Params.md) تعامل می‌کنند.  
@@ -138,6 +147,8 @@
 
 ---
 
+
+## How to navigate the documentation efficiently
 ## چگونه به‌صورت کارآمد در مستندات حرکت کنید
 
 - **شروع از اینجا** و **خانه** را با هم استفاده کنید: **شروع از اینجا** شما را به موضوع درست هدایت می‌کند؛ **خانه** هر فصل را با ارجاع‌های زمانی برای مرور سریع فهرست می‌کند.
@@ -150,6 +161,8 @@
 
 ---
 
+## Where to get help and stay updated
+
 ## از کجا کمک بگیرید و به‌روز بمانید
 
 - **بحث‌های جامعه:** به گفتگوهای جاری بپیوندید و در [تابلوی بحث JCB](https://github.com/orgs/joomengine/discussions) سؤال بپرسید.
@@ -160,6 +173,8 @@
 > 🧭 **نتیجه:** می‌دانید کجا سؤال بپرسید، نمایش‌ها را تماشا کنید و با رشد شما در پلتفرم، بهبودهایی مشارکت کنید.
 
 ---
+
+## Ready for your next step?
 
 ## آماده قدم بعدی خود هستید؟
 
