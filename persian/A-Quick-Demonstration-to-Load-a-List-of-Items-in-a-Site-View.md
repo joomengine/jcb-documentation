@@ -46,11 +46,9 @@
 ۲. رویکرد **AJAX (روش پیشرفته با استفاده از FooTable)**  
    - مجموعه‌داده‌های بزرگ (تا 10,000 آیتم) را بارگذاری می‌کند.  
    - از بارگذاری غیرهمزمان در پس زمینه (asynchronous آسینکرون) از طریق جاوااسکریپت و نقطه‌های پایانی جیسونJSON endpoint استفاده می‌کند.  
-   - Ideal for responsive and editable tables.
    - برای جدول‌های واکنش‌گرا و قابل‌ویرایش ایده‌آل است.
 
-> **Tip:** If your dataset exceeds ~100 records per page, prefer the AJAX + FooTable approach for better performance and user experience.
-> **نکته:** اگر مجموعه‌داده‌تان از ~100 رکورد در هر صفحه بیشتر است، برای عملکرد و تجربه کاربری بهتر روش AJAX + FooTable را ترجیح دهید.
+> **نکته:** اگر مجموعه‌داده‌تان از حدود ~100 رکورد در هر صفحه بیشتر است، برای عملکرد و تجربه کاربری بهتر، روش AJAX + FooTable را ترجیح دهید.
 
 ---
 
