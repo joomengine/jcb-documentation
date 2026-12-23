@@ -93,7 +93,7 @@ This ensures that all sermons are loaded, respecting Joomla access permissions.
 
 ---
 
-## 🔗 Step 5: Understanding Helper Routes
+## Step 5: Understanding Helper Routes
 
 [00:08:01](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h08m01s)
 
