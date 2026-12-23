@@ -100,26 +100,22 @@
 
 ---
 
-## 🔗 Step 5: Understanding Helper Routes
-## 🔗 گام ۵: آشنایی با مسیرهای هلپر Helper Routes
+## Step 5: Understanding Helper Routes
+## گام ۵: آشنایی با مسیرهای هلپر Helper Routes
 
 [00:08:01](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h08m01s)
 
-JCB auto-generates helper classes (e.g., `/helpers/route.php`) that build frontend URLs dynamically.
-Each list or item link uses route helpers like:
-JCB کلاس‌های هلپر را به‌طور خودکار- تولید می‌کند (مثلاً..، `/helpers/route.php`) که URLهای فرانت‌اند را به‌صورت پویا می‌سازند.
-هر پیوند فهرست یا آیتم از هلپرهای مسیر مانند این استفاده می‌کند:
+کمپوننت JCB کلاس‌های هلپر helper را به‌طور خودکار تولید می‌کند (مثلا، `/helpers/route.php`) که URLهای فرانت‌اند را به‌صورت پویا می‌سازند.
+هر پیوند لیست یا آیتم از هلپرهای مسیر route helper مانند این استفاده می‌کند:
 
 ```php
 SermondistributorHelperRoute::getSermonRoute($slug);
 SermondistributorHelperRoute::getSeriesRoute($slug);
 ```
 
-These static methods:
 این متدهای ایستا:
 
-* Create SEO-friendly URLs based on the item's slug (`alias:id`).
-* ایجاد URLهای سازگار با SEO بر اساس اسلاگ آیتم-'s slug (`alias:id`).
+* ایجاد URLهای سازگار با SEO بر اساس اسلاگ slug آیتم (`alias:id`).
 * Append the correct `Itemid` for menu context.
 * `Itemid` درست را برای زمینه منو اضافه می‌کنند.
 * Use `JRoute::_()` to convert URLs according to Joomla's SEF settings.
