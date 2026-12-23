@@ -86,15 +86,12 @@
 
 [00:06:00](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h06m00s)
 
-Navigate to **Dynamic GETs** in JCB.
-You'll see existing queries - for example, fetching sermons or preachers. Each "List Query" retrieves multiple records from the database.
 به **Dynamic GETs** در JCB بروید.
 کوئری‌های موجود را خواهید دید - برای مثال، کوئری‌هایی برای دریافت پندها Sermons یا پند دهندگان Preachers. هر "لیست‌کوئری" چندین رکورد را از دیتابیس دریافت می‌کند.
 
 ما مورد جدیدی با نام **`Sermons All همه  پندها`** ایجاد می‌کنیم.
 
-1. **Duplicate** an existing Sermons GET query.
-1. یک کوئری GET موجود برای موعظه‌ها را **تکثیر** کنید.
+۱. یک کوئری GET موجود برای پندها را **تکثیر** کنید.
 2. Rename it to **`Sermons All`**.
 2. نام آن را به **`Sermons All`** تغییر دهید.
 3. Remove unnecessary filters (like `preacher_id`).
