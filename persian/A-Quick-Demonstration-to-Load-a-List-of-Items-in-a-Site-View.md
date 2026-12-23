@@ -39,15 +39,11 @@
 
   
 ۱. **Dynamic GET (روش استاندارد)**  
-   - Built directly within JCB.  
-   - مستقیماً در JCB ساخته می‌شود.  
-   - Good for small to medium datasets (~100 items per page).  
+   - مستقیماً درون JCB ساخته می‌شود.  
    - برای مجموعه‌داده‌های کوچک تا متوسط (~100 آیتم در هر صفحه) مناسب است.  
-   - Uses pagination.  
-   - از صفحه‌بندی استفاده می‌کند.  
-
-2. **AJAX (advanced method using FooTable)**  
-2. **AJAX (روش پیشرفته با استفاده از FooTable)**  
+   - از صفحه‌بندی (pagination) استفاده می‌کند.
+     
+۲. **AJAX (روش پیشرفته با استفاده از FooTable)**  
    - Loads large datasets (up to 10,000 items).  
    - مجموعه‌داده‌های بزرگ (تا 10,000 آیتم) را بارگذاری می‌کند.  
    - Uses asynchronous loading via JavaScript and JSON endpoints.  
