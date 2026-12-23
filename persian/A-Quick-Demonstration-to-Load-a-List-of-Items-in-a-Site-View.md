@@ -53,15 +53,12 @@
 ---
 
 ## Step 3: Review the AJAX FooTable Example  
-## ۳. مرور نمونه AJAX FooTable  
+## گام ۳: مرور مثال AJAX FooTable  
 [00:02:35](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h02m35s)
 
-FooTable dynamically loads data into an HTML table with only minimal JavaScript:
-FooTable داده‌ها را به‌صورت پویا در یک جدول HTML و با حداقل جاوااسکریپت بارگذاری می‌کند:
-
-- A **URL for the column headers** (JSON source)  
-- یک **نشانی اینترنتی برای سرستون‌ها** (منبع JSON)  
-- A **URL for the item data** (JSON endpoint)  
+رویکرد FooTable به‌صورت پویا داده‌ها را در یک جدول HTML و با حداقل جاوااسکریپت بارگذاری می‌کند:
+  
+- یک **نشانی اینترنتی URL برای سرستون‌ها** (منبع JSON)  
 - یک **نشانی اینترنتی برای داده‌های آیتم‌ها** (نقطه پایانی JSON)  
 
 ```html
@@ -74,23 +71,18 @@ FooTable داده‌ها را به‌صورت پویا در یک جدول HTML �
 </script>
 ````
 
-This method supports:
 این روش از موارد زیر پشتیبانی می‌کند:
 
-* **Responsive layouts**
 * **لایه‌های واکنش‌گرا**
-* **Instant editing**
 * **ویرایش فوری**
-* **Pagination within the table**
-* **صفحه‌بندی درون جدول**
+* **صفحه‌بندی Pagination درون جدول**
 
-> ⚙️ Joomla also provides similar table libraries, but FooTable remains a reliable, lightweight solution that integrates smoothly with JCB.
-> ⚙️ جوملا همچنین کتابخانه‌های جدولی مشابهی ارائه می‌دهد،، اما FooTable همچنان راهکاری مطمئن و سبک‌وزن است که به‌خوبی با JCB یکپارچه می‌شود.
+> ⚙️ جوملا همچنین کتابخانه‌های جدولی مشابهی ارائه می‌دهد، اما FooTable همچنان راهکاری مطمئن و سبک‌وزن است که به‌خوبی با JCB یکپارچه می‌شود.
 
 ---
 
 ## Step 4: Build a Dynamic GET Query
-## ۴. ساخت کوئری Dynamic GET
+## گام ۴: ساخت کوئری Dynamic GET
 
 [00:06:00](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h06m00s)
 
