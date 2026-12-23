@@ -15,7 +15,7 @@
 ---
 
 ## Step 1: Review Existing Site Views  
-## مرحله ۱: مرور ویو‌سایت‌های موجود  
+## گام ۱: مرور ویو‌سایت‌های موجود  
 [00:00:35](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h00m35s)
 
 با بررسی ویوسایت‌های موجود خود در JCB شروع کنید.  
@@ -32,7 +32,7 @@
 ---
 
 ## Step 2: Understand the Two List-Building Methods  
-## مرحله ۲: آشنایی با دو روش ساخت فهرست-  
+## گام ۲: آشنایی با دو روش ساخت لیست   
 [00:01:05](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h01m05s)
 
 There are **two main approaches** to load a list of items in a site view:
