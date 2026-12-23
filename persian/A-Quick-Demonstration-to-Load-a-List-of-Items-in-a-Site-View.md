@@ -44,10 +44,8 @@
    - از صفحه‌بندی (pagination) استفاده می‌کند.
      
 ۲. رویکرد **AJAX (روش پیشرفته با استفاده از FooTable)**  
-   - Loads large datasets (up to 10,000 items).  
    - مجموعه‌داده‌های بزرگ (تا 10,000 آیتم) را بارگذاری می‌کند.  
-   - Uses asynchronous loading via JavaScript and JSON endpoints.  
-   - از بارگذاری ناهمگام از طریق جاوااسکریپت و نقطه‌های پایانی JSON استفاده می‌کند.  
+   - از بارگذاری غیرهمزمان در پس زمینه (asynchronous آسینکرون) از طریق جاوااسکریپت و نقطه‌های پایانی جیسونJSON endpoint استفاده می‌کند.  
    - Ideal for responsive and editable tables.
    - برای جدول‌های واکنش‌گرا و قابل‌ویرایش ایده‌آل است.
 
