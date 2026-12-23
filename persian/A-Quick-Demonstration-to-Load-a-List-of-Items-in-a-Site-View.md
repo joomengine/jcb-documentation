@@ -37,8 +37,8 @@
 
 برای بارگذاری فهرستی از آیتم‌ها در یک سایت‌ویو **دو رویکرد اصلی** وجود دارد:
 
-1. **Dynamic GET (standard method)**  
-1. **Dynamic GET (روش استاندارد)**  
+  
+۱. **Dynamic GET (روش استاندارد)**  
    - Built directly within JCB.  
    - مستقیماً در JCB ساخته می‌شود.  
    - Good for small to medium datasets (~100 items per page).  
