@@ -92,15 +92,11 @@
 ما مورد جدیدی با نام **`Sermons All همه  پندها`** ایجاد می‌کنیم.
 
 ۱. یک کوئری GET موجود برای پندها را **تکثیر** کنید.
-2. Rename it to **`Sermons All`**.
-2. نام آن را به **`Sermons All`** تغییر دهید.
-3. Remove unnecessary filters (like `preacher_id`).
-3. فیلترهای غیرضروری (مانند `preacher_id`) را حذف کنید.
-4. Keep only the **access level** filter for good practice.
-4. برای رعایت رویه‌های درست فقط فیلتر **سطح دسترسی** را نگه دارید.
+۲. نام آن را به **`Sermons All`** تغییر نام دهید.
+۳. فیلترهای غیرضروری را حذف کنید (مانند `preacher_id`).
+4. فقط فیلتر **سطح دسترسی** را به عنوان یک رویه‌ صحیح حفظ کنید.
 
-This ensures that all sermons are loaded, respecting Joomla access permissions.
-با این کار، همه موعظه‌ها بارگذاری می‌شوند و مجوزهای دسترسی جوملا رعایت می‌شوند.
+این تضمین می‌کند که همه پندها بارگذاری شوند، با رعایت مجوزهای دسترسی جوملا.
 
 ---
 
