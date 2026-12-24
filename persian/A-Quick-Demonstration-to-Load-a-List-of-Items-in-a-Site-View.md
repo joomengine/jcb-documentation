@@ -116,13 +116,10 @@ SermondistributorHelperRoute::getSeriesRoute($slug);
 این متدهای ایستا:
 
 * ایجاد URLهای سازگار با SEO بر اساس اسلاگ slug آیتم (`alias:id`).
-* Append the correct `Itemid` for menu context.
-* `Itemid` درست را برای زمینه منو اضافه می‌کنند.
-* Use `JRoute::_()` to convert URLs according to Joomla's SEF settings.
-* از `JRoute::_()` برای تبدیل URLها مطابق با تنظیمات SEF جوملا' استفاده کنید.
+* افزودن `Itemid` صحیح برای زمینه منو.
+* استفاده از `Route::_()` برای تبدیل URLها مطابق با تنظیمات SEF جوملا.
 
-> **Note:** You rarely need to manually modify these - JCB handles their generation dynamically.
-> **یادداشت:** به‌ندرت لازم است این موارد را به‌صورت دستی تغییر دهید - JCB تولید آن‌ها را به‌صورت پویا مدیریت می‌کند.
+> **نکته:** به‌ندرت لازم است این موارد را به‌صورت دستی تغییر دهید - JCB تولید آن‌ها را به‌صورت پویا مدیریت می‌کند.
 
 ---
 
