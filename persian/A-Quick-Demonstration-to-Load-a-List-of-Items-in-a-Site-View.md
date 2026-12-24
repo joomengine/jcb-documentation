@@ -124,15 +124,13 @@ SermondistributorHelperRoute::getSeriesRoute($slug);
 ---
 
 ## Step 6: Create the Site View "All Sermons"
-## ۶. ایجاد ویوی سایت "همه موعظه‌ها"
+## گام ۶: ایجاد سایت‌ویوی "All Sermons" همه پندها
 
 [00:14:27](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h14m27s)
 
-Now that we have a working query, create a new **Site View** called **"All Sermons"**:
-حالا که یک کوئری کارآمد داریم، یک **ویوی سایت** جدید با نام **"All Sermons"** ایجاد کنید:
+حالا که یک کوئری کارآمد داریم، یک **سایت‌ویوی** جدید با نام **"All Sermons"** ایجاد کنید:
 
-1. Duplicate the existing **Preachers** or **Sermons** site view.
-1. ویوی سایت موجود **واعظان** یا **موعظه‌ها** را تکثیر کنید.
+۱. سایت‌ویوی موجود **Preachers** پنددهندگان یا **Sermons** پندها را تکثیر کنید.
 2. Rename it to **All Sermons**.
 2. نام آن را به **همه موعظه‌ها** تغییر دهید.
 3. Update the **Dynamic GET** source to `sermons_all`.
