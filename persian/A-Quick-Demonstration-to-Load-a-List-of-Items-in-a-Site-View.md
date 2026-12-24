@@ -131,19 +131,14 @@ SermondistributorHelperRoute::getSeriesRoute($slug);
 حالا که یک کوئری کارآمد داریم، یک **سایت‌ویوی** جدید با نام **"All Sermons"** ایجاد کنید:
 
 ۱. سایت‌ویوی موجود **Preachers** پنددهندگان یا **Sermons** پندها را تکثیر کنید.
-2. Rename it to **All Sermons**.
-2. نام آن را به **همه موعظه‌ها** تغییر دهید.
-3. Update the **Dynamic GET** source to `sermons_all`.
-3. منبع **Dynamic GET** را به `sermons_all` به‌روزرسانی کنید.
-4. Update `params` keys and references from `preacher` to `all`.
-4. کلیدها و ارجاع‌های `params` را از `preacher` به `all` به‌روزرسانی کنید.
-5. Adjust context values to use `sermon` for permissions.
-5. مقادیر زمینه را برای استفاده از `sermon` جهت مجوزها تنظیم کنید.
+۲. آن را به **All Sermons** همه پندها تغییر نام دهید.
+۳. منبع **Dynamic GET** را به `sermons_all` به‌روزرسانی کنید.
+۴. کلیدها و ارجاع‌های `params` را از `preacher` به `all` به‌روزرسانی کنید.
+۵. مقادیر زمینه context را برای استفاده از `sermon` جهت سطح دسترسی تنظیم کنید.
 6. Remove preacher-specific areas (like hit counters or preacher info).
-6. بخش‌های مختص موعظه‌گر- را( مانند شمارنده بازدید یا اطلاعات موعظه‌گر). حذف کنید
+۶. بخش‌های مختص preacher را ( مانند شمارنده بازدید یا اطلاعات preacher پنددهنده) حذف کنید.
 
-This ensures the new view cleanly represents all sermons without filters.
-با این کار ویوی جدید بدون فیلتر همه موعظه‌ها را به‌درستی نمایش می‌دهد.
+این تضمین می‌کند که ویوی جدید بدون فیلتر همه پندها sermons را به‌طور تمیز نمایش می‌دهد.
 
 ---
 
