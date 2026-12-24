@@ -93,7 +93,7 @@ This ensures that all sermons are loaded, respecting Joomla access permissions.
 
 ---
 
-## 🔗 Step 5: Understanding Helper Routes
+## Step 5: Understanding Helper Routes
 
 [00:08:01](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h08m01s)
 
@@ -109,7 +109,7 @@ These static methods:
 
 * Create SEO-friendly URLs based on the item's slug (`alias:id`).
 * Append the correct `Itemid` for menu context.
-* Use `JRoute::_()` to convert URLs according to Joomla's SEF settings.
+* Use `Route::_()` to convert URLs according to Joomla's SEF settings.
 
 > **Note:** You rarely need to manually modify these - JCB handles their generation dynamically.
 

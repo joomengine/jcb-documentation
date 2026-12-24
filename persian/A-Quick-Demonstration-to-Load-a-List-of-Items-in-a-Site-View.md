@@ -1,0 +1,318 @@
+# A Quick Demonstration to Load a List of Items in a Site View
+# نمایشی سریع برای بارگذاری فهرستی از آیتم‌ها در یک ویوی سایت
+
+این آموزش نشان می‌دهد چگونه با استفاده از هر دو روش **Dynamic GET** و **AJAX (FooTable)**، یک **لیست‌ویو** در جوملا کامپوننت بیلدر (JCB) بسازید و پیکربندی کنید. همچنین - مطابق با گردش‌کار دقیق جوملا کامپوننت بیلدر - نحوه ی یکپارچه‌سازی این فهرست در یک سایت‌ویو Site View، تنظیم قالب‌ها و مدیریت فیلدهای پیکربندی را پوشش می‌دهد.
+>  **هدف:** بارگذاری فهرستی از آیتم‌ها (در این مورد، sermons (پندها)) در یک سایت‌‌ویوی جوملا، بدون فیلتر و همراه با صفحه‌بندی و کنترل لایه‌بندی.
+
+---
+
+## Overview
+## مرور
+ 
+در جوملا کامپوننت بیلدر، **سایت‌ویوها** آنچه کاربران در فرانت‌اند می‌بینند را تعریف می‌کند. می‌توانید از **کوئری‌های Dynamic GET** برای دریافت داده از جدول‌های دیتابیس و نمایش آن‌ها در فهرست‌ها list، گریدها grid ، یا جدول‌ها استفاده کنید.  
+این آموزش، کامپوننت نمونه Sermon Distributor را بسط می‌دهد تا بارگذاری **همه Sermon (پند) ها** را در یک سایت‌ویو، با گزینه‌های نمایش انعطاف‌پذیر نشان دهد.
+
+---
+
+## Step 1: Review Existing Site Views  
+## گام ۱: مرور سایت‌ویوهای موجود  
+[00:00:35](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h00m35s)
+
+با بررسی سایت‌ویوهای موجود خود در JCB شروع کنید.  
+در این مثال، کامپوننت Sermon Distributor از قبل چندین ویو دارد:
+
+- Sermons  (پندها)
+- Preachers (پند دهندگان)
+- Series  
+- Categories  
+- API  
+
+برای این آموزش، ما ویوی **Preachers** را تغییر می‌دهیم چون این یک **کوئری فهرست**، مناسب برای نمایش است.
+
+---
+
+## Step 2: Understand the Two List-Building Methods  
+## گام ۲: آشنایی با دو روش ساخت لیست   
+[00:01:05](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h01m05s)
+
+برای بارگذاری فهرستی از آیتم‌ها در یک سایت‌ویو **دو رویکرد اصلی** وجود دارد:
+
+  
+۱. رویکرد **Dynamic GET (روش استاندارد)**  
+   - مستقیماً درون JCB ساخته می‌شود.  
+   - برای مجموعه‌داده‌های کوچک تا متوسط (~100 آیتم در هر صفحه) مناسب است.  
+   - از صفحه‌بندی (pagination) استفاده می‌کند.
+     
+۲. رویکرد **AJAX (روش پیشرفته با استفاده از FooTable)**  
+   - مجموعه‌داده‌های بزرگ (تا 10,000 آیتم) را بارگذاری می‌کند.  
+   - از بارگذاری غیرهمزمان در پس زمینه (asynchronous آسینکرون) از طریق جاوااسکریپت و نقطه‌های پایانی جیسون JSON endpoint استفاده می‌کند.  
+   - برای جدول‌های واکنش‌گرا و قابل‌ویرایش ایده‌آل است.
+
+> **نکته:** اگر مجموعه‌داده‌تان از حدود ~100 رکورد در هر صفحه بیشتر است، برای عملکرد و تجربه کاربری بهتر، روش AJAX + FooTable را ترجیح دهید.
+
+---
+
+## Step 3: Review the AJAX FooTable Example  
+## گام ۳: مرور مثال AJAX FooTable  
+[00:02:35](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h02m35s)
+
+رویکرد FooTable به‌صورت پویا داده‌ها را در یک جدول HTML و با حداقل جاوااسکریپت بارگذاری می‌کند:
+  
+- یک **نشانی اینترنتی URL برای سرستون‌ها** (منبع JSON)  
+- یک **نشانی اینترنتی برای داده‌های آیتم‌ها** (نقطه پایانی JSON)  
+
+```html
+<table id="sermons-table" class="footable"></table>
+<script>
+  $('#sermons-table').footable({
+      "columns": "path/to/columns.json",
+      "rows": "path/to/items.json"
+  });
+</script>
+````
+
+این روش از موارد زیر پشتیبانی می‌کند:
+
+* **لایه‌های واکنش‌گرا**
+* **ویرایش فوری**
+* **صفحه‌بندی Pagination درون جدول**
+
+> ⚙️ جوملا همچنین کتابخانه‌های جدولی مشابهی ارائه می‌دهد، اما FooTable همچنان راهکاری مطمئن و سبک‌وزن است که به‌خوبی با JCB یکپارچه می‌شود.
+
+---
+
+## Step 4: Build a Dynamic GET Query
+## گام ۴: ساخت کوئری Dynamic GET
+
+[00:06:00](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h06m00s)
+
+به **Dynamic GETs** در JCB بروید.
+کوئری‌های موجود را خواهید دید - برای مثال، کوئری‌هایی برای دریافت پندها Sermons یا پند دهندگان Preachers. هر "لیست‌کوئری" چندین رکورد را از دیتابیس دریافت می‌کند.
+
+ما مورد جدیدی با نام **`Sermons All`** همه  پندها ایجاد می‌کنیم.
+
+1. یک کوئری GET موجود برای Sermons پندها را **تکثیر** کنید.
+2. نام آن را به **`Sermons All`** تغییر نام دهید.
+3. فیلترهای غیرضروری را حذف کنید (مانند `preacher_id`).
+4. فقط فیلتر **سطح دسترسی** را به عنوان یک رویه‌ صحیح حفظ کنید.
+
+این تضمین می‌کند که همه پندها sermons All، با رعایت مجوزهای دسترسی جوملا بارگذاری شوند.
+
+---
+
+## Step 5: Understanding Helper Routes
+## گام ۵: آشنایی با مسیرهای هلپر Helper Routes
+
+[00:08:01](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h08m01s)
+
+کمپوننت JCB کلاس‌های هلپر helper را به‌طور خودکار تولید می‌کند (مثلا، `/helpers/route.php`) که URLهای فرانت‌اند را به‌صورت پویا می‌سازند.
+هر پیوند لیست یا آیتم از هلپرهای مسیر route helper مانند این استفاده می‌کند:
+
+```php
+SermondistributorHelperRoute::getSermonRoute($slug);
+SermondistributorHelperRoute::getSeriesRoute($slug);
+```
+
+این متدهای ایستا:
+
+* ایجاد URLهای سازگار با SEO بر اساس اسلاگ slug آیتم (`alias:id`).
+* افزودن `Itemid` صحیح برای زمینه منو.
+* استفاده از `Route::_()` برای تبدیل URLها مطابق با تنظیمات SEF جوملا.
+
+> **نکته:** به‌ندرت لازم است این موارد را به‌صورت دستی تغییر دهید - JCB تولید آن‌ها را به‌صورت پویا مدیریت می‌کند.
+
+---
+
+## Step 6: Create the Site View "All Sermons"
+## گام ۶: ایجاد سایت‌ویوی "All Sermons" همه پندها
+
+[00:14:27](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h14m27s)
+
+حالا که یک کوئری کارآمد داریم، یک **سایت‌ویوی** جدید با نام **"All Sermons"** ایجاد کنید:
+
+1. سایت‌ویوی موجود **Preachers** پنددهندگان یا **Sermons** پندها را تکثیر کنید.
+2. آن را به **All Sermons** همه پندها تغییر نام دهید.
+3. منبع **Dynamic GET** را به `sermons_all` به‌روزرسانی کنید.
+4. کلیدها و ارجاع‌های `params` را از `preacher` به `all` به‌روزرسانی کنید.
+5. مقادیر زمینه context را برای استفاده از `sermon` جهت سطح دسترسی تنظیم کنید.
+6. بخش‌های مختص preacher را ( مانند شمارنده بازدید یا اطلاعات preacher پنددهنده) حذف کنید.
+
+این تضمین می‌کند که ویوی جدید بدون فیلتر همه پندها sermons را به‌طور تمیز نمایش می‌دهد.
+
+---
+
+## Step 7: Adjust Templates and Layouts
+## گام ۷: تنظیم قالب‌ها و لایه‌ها
+
+[00:19:08](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h19m08s)
+
+در بخش **قالب‌های** JCB، لایه‌های زیر را پیدا کرده و به‌روزرسانی کنید:
+
+* `sermons_table`
+* `sermons_grid`
+* `sermons_list`
+
+در هریک از آنها:
+
+* هر پلیس هولدر `SView` را با `all` جایگزین کنید.
+* پارامترهای description توضیحات، category دسته‌بندی و hits بازدیدهای sermon را به‌روزرسانی کنید.
+
+> **نکته:** اگر پارامترها هنوز در پیکربندی کامپوننت تعریف نشده باشند، آن‌ها به مقدار `0` برمی‌گردند - یعنی هیچ داده‌ای بارگذاری نمی‌شود. این مورد را در گام بعدی برطرف خواهید کرد.
+
+---
+
+## Step 8: Extend Component Configuration Fields
+## ۸. گسترش فیلدهای پیکربندی کامپوننت
+
+[00:31:52](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h31m52s)
+
+The component's configuration defines global display options such as:
+پیکربندی کامپوننت' گزینه‌های سراسری نمایش را تعریف می‌کند مانند:
+
+* List style (table/grid/list)
+* سبک فهرست (جدول/شبکه/فهرست)
+* Show/Hide description, hits, downloads, etc.
+* نمایش/پنهان‌کردن توضیحات،، بازدیدها، دانلودها و غیره.
+
+To support the new "All Sermons" view:
+برای پشتیبانی از ویوی جدید "همه موعظه‌ها":
+
+1. Go to **Component Config** in JCB.
+1. در JCB به **پیکربندی کامپوننت** بروید.
+2. Duplicate the relevant "Preacher" fields.
+2. فیلدهای مرتبط با "موعظه‌گر" را کپی کنید.
+3. Rename each to use the prefix `all_` (e.g., `all_display`, `all_hits`, `all_description`).
+3. نام هرکدام را طوری تغییر دهید که از پیشوند `all_` استفاده کند (مثلاً..، `all_display`، `all_hits`، `all_description`).
+4. Mark them as **Global**.
+4. آن‌ها را به‌عنوان **سراسری** علامت‌گذاری کنید.
+5. Add them under a new tab: **All**.
+5. آن‌ها را زیر یک زبانهٔ جدید اضافه کنید: **همه**.
+
+This ensures your "All Sermons" view has its own customizable options.
+این کار تضمین می‌کند که ویوی "همه موعظه‌ها" گزینه‌های قابل‌سفارشی‌سازی مختص به خود را داشته باشد.
+
+---
+
+## Example: Adding Config Fields
+## مثال: افزودن فیلدهای پیکربندی
+
+Example duplicated field:
+فیلد تکراری نمونه:
+
+```
+Label: Show Sermon Description
+Name: all_description
+Type: Radio (Yes/No)
+Default: Yes
+```
+
+Add others for:
+موارد دیگری برای این‌ها اضافه کنید:
+
+* `all_table_grid_list`
+* `all_hits`
+* `all_icon`
+* `all_colour`
+
+After saving, JCB will include them in your component's `/config.xml`.
+پس از ذخیره، JCB آن‌ها را در کامپوننت‌تان قرار می‌دهد' `/config.xml`.
+
+---
+
+## Step 9: Compile and Install the Component
+## ۹. کامپوننت را کامپایل و نصب کنید
+
+[00:25:38](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h25m38s)
+
+1. Click **Compile Component**.
+1. روی **کامپایل کامپوننت** کلیک کنید.
+2. Install the generated ZIP file through Joomla's Extension Manager.
+2. فایل ZIP تولیدشده را از طریق مدیر افزونه‌های جوملا نصب کنید'.
+3. Verify the new **All Sermons** site view appears in your menu item options.
+3. بررسی کنید که ویوی سایت جدید **همه موعظه‌ها** در گزینه‌های آیتم منوی شما نمایش داده شود.
+4. Set appropriate **permissions** under *Options → Permissions* (e.g., allow public access).
+4. مجوزهای مناسب را در **مجوزها** زیر *Options → Permissions* (e.g.، تنظیم کنید تا دسترسی عمومی مجاز شود).
+
+---
+
+## Step 10: Test the Frontend Display
+## ۱۰. نمایش فرانت‌اند را آزمایش کنید
+
+[00:29:38](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h29m38s)
+
+After creating and publishing sermons, refresh the frontend.
+پس از ایجاد و انتشار موعظه‌ها، فرانت‌اند را تازه‌سازی کنید.
+
+You should now see:
+اکنون باید این موارد را ببینید:
+
+* All sermons listed in a paginated table.
+* همه موعظه‌ها در یک جدول صفحه‌بندی‌شده فهرست شده‌اند.
+* Correct series, category, and hit data.
+* سری،، دسته‌بندی و داده‌ها را اصلاح کنید.
+* Working pagination (up to 100 items per page).
+* صفحه‌بندی فعال (تا 100 مورد در هر صفحه).
+* Configurable layouts (grid/table/list) via backend options.
+* لایه‌های قابل‌پیکربندی (شبکه‌ای/جدولی/فهرستی) از طریق گزینه‌های بک‌اند.
+
+---
+
+## Step 11: Verify Config Options
+## ۱۱. گزینه‌های پیکربندی را بررسی کنید
+
+[00:37:10](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h37m10s)
+
+Open your component's backend → **Options**.
+You'll now see a new **All** tab with settings such as:
+کامپوننت خود را باز کنید's backend → **Options**.
+اکنون یک 'll جدید خواهید دید **All** زبانه‌ای با تنظیماتی مانند:
+
+* Display Style (Table / Grid / List)
+* سبک نمایش (جدول / شبکه‌ای / فهرست)
+* Show Hits
+* نمایش بازدیدها
+* Show Description
+* نمایش توضیحات
+
+Adjust and test these to confirm the view updates dynamically.
+این موارد را تنظیم و آزمایش کنید تا مطمئن شوید ویو به‌صورت پویا به‌روزرسانی می‌شود.
+
+---
+
+## Summary
+## خلاصه
+
+You've successfully:
+شما با موفقیت':
+
+* Created a **Dynamic GET** query to load all items.
+* یک کوئری **Dynamic GET** برای بارگذاری همه موارد ایجاد کردید.
+* Built a **new Site View** called *All Sermons*.
+* یک **ویوی سایت جدید** با نام *همه موعظه‌ها* ساختید.
+* Updated **templates and params** for the new view.
+* **قالب‌ها و پارامترها** را برای ویوی جدید به‌روزرسانی کردید.
+* Added **component configuration fields** for custom layout control.
+* **فیلدهای پیکربندی کامپوننت** را برای کنترل لایه سفارشی اضافه کردید.
+* Compiled and tested your component in Joomla.
+* کامپوننت خود را در جوملا کامپایل و آزمایش کردید.
+
+This same process can be used to create similar "All Items" views for any entity in your JCB-built components.
+از همین فرایند می‌توان برای ایجاد ویوهای مشابه "همهٔ موارد" برای هر موجودیتی در کامپوننت‌های ساخته‌شده با JCB-. استفاده کرد
+
+---
+
+## Developer Notes
+## یادداشت‌های توسعه‌دهنده
+
+* Dynamic GETs are stored under `/admin/models/get/` after compile.
+* Dynamic GETها پس از کامپایل در `/admin/models/get/` ذخیره می‌شوند.
+* Template overrides can be added under `/site/views/[view]/tmpl/`.
+* جایگزین‌های قالب را می‌توان در `/site/views/[view]/tmpl/` اضافه کرد.
+* Config fields map to XML definitions in `/admin/config.xml`.
+* فیلدهای پیکربندی به تعاریف XML در `/admin/config.xml` نگاشت می‌شوند.
+* Use `JRoute::_()` for SEF-compliant links.
+* برای پیوندهای سازگار با SEF از `JRoute::_()` استفاده کنید-.
+* Pagination defaults are managed through Joomla's core `pagination.php`.
+* مقادیر پیش‌فرض صفحه‌بندی از طریق هستهٔ جوملا' مدیریت می‌شوند `pagination.php`.
+
+---
