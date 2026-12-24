@@ -135,7 +135,6 @@ SermondistributorHelperRoute::getSeriesRoute($slug);
 3. منبع **Dynamic GET** را به `sermons_all` به‌روزرسانی کنید.
 4. کلیدها و ارجاع‌های `params` را از `preacher` به `all` به‌روزرسانی کنید.
 5. مقادیر زمینه context را برای استفاده از `sermon` جهت سطح دسترسی تنظیم کنید.
-6. Remove preacher-specific areas (like hit counters or preacher info).
 6. بخش‌های مختص preacher را ( مانند شمارنده بازدید یا اطلاعات preacher پنددهنده) حذف کنید.
 
 این تضمین می‌کند که ویوی جدید بدون فیلتر همه پندها sermons را به‌طور تمیز نمایش می‌دهد.
