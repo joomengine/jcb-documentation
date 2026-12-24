@@ -109,7 +109,7 @@ These static methods:
 
 * Create SEO-friendly URLs based on the item's slug (`alias:id`).
 * Append the correct `Itemid` for menu context.
-* Use `JRoute::_()` to convert URLs according to Joomla's SEF settings.
+* Use `Route::_()` to convert URLs according to Joomla's SEF settings.
 
 > **Note:** You rarely need to manually modify these - JCB handles their generation dynamically.
 
