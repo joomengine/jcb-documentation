@@ -142,27 +142,22 @@ SermondistributorHelperRoute::getSeriesRoute($slug);
 ---
 
 ## Step 7: Adjust Templates and Layouts
-## ۷. تنظیم قالب‌ها و لایه‌ها
+## گام ۷: تنظیم قالب‌ها و لایه‌ها
 
 [00:19:08](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h19m08s)
 
-In your JCB **Templates** area, locate and update the following layouts:
-در بخش **قالب‌ها**ی JCB، لایه‌های زیر را پیدا کرده و به‌روزرسانی کنید:
+در بخش **قالب‌های** JCB، لایه‌های زیر را پیدا کرده و به‌روزرسانی کنید:
 
 * `sermons_table`
 * `sermons_grid`
 * `sermons_list`
 
-Within each:
-در هرکدام:
+در هریک از آنها:
 
-* Replace any `SView` placeholder with `all`.
 * هر پلیس هولدر `SView` را با `all` جایگزین کنید.
-* Update params for sermon description, category, and hits.
-* پارامترهای توضیحات موعظه،، دسته‌بندی و بازدیدها را به‌روزرسانی کنید.
+* پارامترهای به description توضیحات پند sermon ، category دسته‌بندی و hits بازدیدها را به‌روزرسانی کنید.
 
-> **Tip:** If params aren't defined yet in the component config, they'll fall back to `0` - meaning no data loads. You'll fix this in the next step.
-> **نکته:** اگر پارامترها هنوز در پیکربندی کامپوننت تعریف نشده باشند'، آن‌ها به' مقدار پیش‌فرض `0` - برمی‌گردند یعنی هیچ داده‌ای بارگذاری نمی‌شود. این مورد را در مرحله بعد برطرف می‌کنید'.
+> **نکته:** اگر پارامترها هنوز در پیکربندی کامپوننت تعریف نشده باشند، آن‌ها به مقدار `0` برمی‌گردند - یعنی هیچ داده‌ای بارگذاری نمی‌شود. این مورد را در گام بعدی برطرف خواهید کرد.
 
 ---
 
